@@ -6,6 +6,7 @@
 ![Focus](https://img.shields.io/badge/Focus-AI%20%26%20Automation-purple)
 ![Education](https://img.shields.io/badge/Education-Digital%20Business-green)
 ![Portfolio](https://img.shields.io/badge/Portfolio-Active%20Development-orange)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juuso-k%C3%A4lvi%C3%A4-ba1a502a4/)
 
 ## About Me
 
@@ -227,7 +228,7 @@ are intentionally excluded.
 
 The portfolio is continuously updated as projects evolve.
 
-## Contact
+## Contact & Professional Opportunities
 
 Open to professional opportunities in:
 
@@ -238,10 +239,14 @@ Open to professional opportunities in:
 - Technology and Process Development
 - Project Management
 
-Based in Finland.
+Based in South Karelia, Finland.
 
-Open to local on-site opportunities, hybrid work and
-international remote opportunities.
+Open to local on-site opportunities, hybrid work across
+Finland and international remote opportunities.
+
+### Connect with me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Juuso%20K%C3%A4lvi%C3%A4-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juuso-k%C3%A4lvi%C3%A4-ba1a502a4/)
 
 ---
 
