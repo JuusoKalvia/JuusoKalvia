@@ -109,7 +109,7 @@ marketing campaign.
 
 ---
 
-### 03 — JK Systems: Autonomous Multi-Agent Architecture
+### 03 — Routapaja: Autonomous Multi-Agent Architecture
 
 ![Status](https://img.shields.io/badge/Status-In%20Development-orange)
 
