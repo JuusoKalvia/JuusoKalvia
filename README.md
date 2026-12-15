@@ -132,10 +132,7 @@ under defined financial, technical and operational constraints.
 - Platform independence
 - Continuous improvement
 
-JK Systems is the current working name of this independent
-development project.
-
-[View Project Architecture & Roadmap →](https://github.com/JuusoKalvia/jk-systems-architecture)
+[View Project Architecture & Roadmap →](https://github.com/JuusoKalvia/routapaja-architecture)
 
 ## Technologies & Tools
 
