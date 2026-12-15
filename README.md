@@ -6,7 +6,7 @@
 ![Focus](https://img.shields.io/badge/Focus-AI%20%26%20Automation-purple)
 ![Education](https://img.shields.io/badge/Education-Digital%20Business-green)
 ![Portfolio](https://img.shields.io/badge/Portfolio-Active%20Development-orange)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juuso-k%C3%A4lvi%C3%A4-ba1a502a4/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juusokalvia/)
 
 ## About Me
 
@@ -246,7 +246,7 @@ Finland and international remote opportunities.
 
 ### Connect with me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Juuso%20K%C3%A4lvi%C3%A4-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juuso-k%C3%A4lvi%C3%A4-ba1a502a4/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juusokalvia/)
 
 ---
 
